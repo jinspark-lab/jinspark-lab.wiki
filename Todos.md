@@ -5,12 +5,15 @@
  : https://github.com/jinspark-lab/jinspark-lab-front/commit/5d5f089a139f8cdfb47429b3018334cd3a32f62d 
 
 2. Exception Handlers (BE)
+ : https://github.com/jinspark-lab/jinspark-lab/pull/49 
 
 3. Define Common Structured Response Entity (BE)
+ : https://github.com/jinspark-lab/jinspark-lab/pull/49
 
 4. Login & Auth
 
 5. Test environment
+ : https://github.com/jinspark-lab/jinspark-lab/pull/49
 
 6. Add Ehcache & Redis
 
