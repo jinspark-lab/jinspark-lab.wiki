@@ -14,3 +14,10 @@
 2. After OIDC Connect (Authentication), It is required to "Authorize" from service layer
 
 3. 
+
+### Considerations
+
+- Amazon Cognito supports Authentication & Authorization, but its Authorization only works for AWS resources (Not Application level Authorization)
+
+- Use OIDC and implement OAuth by myself.
+
