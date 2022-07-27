@@ -17,7 +17,7 @@
 
 ### Considerations
 
-- Amazon Cognito supports Authentication & Authorization, but its Authorization only works for AWS resources (Not Application level Authorization)
+- Amazon Cognito supports Authentication(Userpool) & Authorization(Identitypool), but its Authorization only works for AWS resources (Not Application level Authorization)
 
 - Use OIDC and implement OAuth by myself.
 
