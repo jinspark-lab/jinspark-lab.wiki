@@ -36,6 +36,7 @@ It depends on project itself. This could be implemented as MSA.
 - Database Layer uses MySQL as Main DB backend and Redis(ElastiCache) as Cache layer.
 
 ### Access Layer
+![Access](https://d26rx9t37cawwe.cloudfront.net/accessflow.png)
 - Frontend & Backend is behind CloudFront distribution. Backend path is mapped from /api path.
 - Frontend URL : www.jinspark-lab.click/index.html
 - Backend API URL : www.jinspark-lab.click/api
