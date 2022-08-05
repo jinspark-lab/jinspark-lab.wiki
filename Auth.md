@@ -1,6 +1,8 @@
 
 ### Workflow
 
+![authflow](https://d26rx9t37cawwe.cloudfront.net/authflow.png)
+
 1. Users login via IDP.
 
 2. Every users can modify their pages (Admin) & publish services. (Users have authorities to do some of works)
