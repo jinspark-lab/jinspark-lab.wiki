@@ -35,6 +35,9 @@ It depends on project itself. This could be implemented as MSA.
 - Admin is also implemented inside Backend (Physically Same infrastructure)
 - Database Layer uses MySQL as Main DB backend and Redis(ElastiCache) as Cache layer.
 
+### Access Layer
+- Frontend & Backend is behind CloudFront distribution. Backend path is mapped from /api path.
+
 ## DevOps Architecture
 
 ![DevOps](https://d26rx9t37cawwe.cloudfront.net/devops_infra_highlevel.png)
