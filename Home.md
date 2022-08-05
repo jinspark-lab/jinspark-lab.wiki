@@ -37,6 +37,8 @@ It depends on project itself. This could be implemented as MSA.
 
 ### Access Layer
 - Frontend & Backend is behind CloudFront distribution. Backend path is mapped from /api path.
+- Frontend URL : www.jinspark-lab.click/index.html
+- Backend API URL : www.jinspark-lab.click/api
 
 ## DevOps Architecture
 
