@@ -20,6 +20,14 @@
 
 3. TVM should implement refresh for Token Refresh.
 
+### Access Token & Refresh Token Workflow
+
+1. Use Access Token in Session Storage for authorization.
+
+2. Use Refresh Token in Cookie for verification & Access Token Refresh.
+
+3. Refresh Token is managed by Server database, and use it for refreshing Access Token.
+
 ### Considerations
 
 - Amazon Cognito supports Authentication(Userpool) & Authorization(Identitypool), but its Authorization only works for AWS resources (Not Application level Authorization)
