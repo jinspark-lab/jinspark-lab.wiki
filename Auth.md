@@ -33,3 +33,9 @@
 - Amazon Cognito supports Authentication(Userpool) & Authorization(Identitypool), but its Authorization only works for AWS resources (Not Application level Authorization)
  -> To prevent AWS resources access control, Not using Cognito.
 
+
+### Related
+
+- https://github.com/jinspark-lab/jinspark-lab/issues/38
+
+
