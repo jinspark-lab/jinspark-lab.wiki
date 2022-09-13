@@ -7,6 +7,12 @@
 - MyBatis
 - MySQL
 
+## Dev
+- Commandline : clean install package cargo:run
+
+## Prd
+- Commandline : clean install package
+
 # Frontend Runtime
 
 - React
