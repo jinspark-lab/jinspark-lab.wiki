@@ -28,6 +28,21 @@
 
 3. Refresh Token is managed by Server database, and use it for refreshing Access Token.
 
+### UserContextHolder
+
+1. Do User Authorization inside of AuthorizationInterceptor (Spring Interceptor)
+
+2. In AUthorizationInterceptor, verify request client with its JWT header(Authorization Header) and Token Cookie
+
+3. After verification success, store user information into SecurityContextHolder (ThreadLocal feature of Spring Security)
+
+4. Use user auth information from SecurityContextHolder in UserService
+
+5. If authorization / verification failed, it returns client to re-login / send /refresh API.
+
+Please refer to the issue : https://github.com/jinspark-lab/jinspark-lab/issues/42
+
+
 ### Considerations
 
 - Amazon Cognito supports Authentication(Userpool) & Authorization(Identitypool), but its Authorization only works for AWS resources (Not Application level Authorization)
