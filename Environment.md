@@ -15,5 +15,7 @@
 
 # Frontend Runtime
 
-- React
+- Frontend : React 18
+- Npm : Nodejs 14 env
+
 
