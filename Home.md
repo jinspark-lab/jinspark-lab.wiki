@@ -22,7 +22,7 @@ Web service includes below functionalities.
 3. System : Docker, ECS(Orchestration)
 4. VCS : Github (This repo!)
 
-### Sub-projects
+### User Apps
 
 It depends on project itself. This could be implemented as MSA.
 
