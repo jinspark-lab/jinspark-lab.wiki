@@ -10,12 +10,12 @@
 3. Define Common Structured Response Entity (BE)
  : https://github.com/jinspark-lab/jinspark-lab/pull/49
 
-4. Login & Auth
+4. Login & Auth : https://github.com/jinspark-lab/jinspark-lab/pull/54
 
 5. Test environment
  : https://github.com/jinspark-lab/jinspark-lab/pull/49
 
-6. Add Ehcache & Redis
+6. Add Ehcache & Redis : https://github.com/jinspark-lab/jinspark-lab/pull/67
 
 7. Logging
 
