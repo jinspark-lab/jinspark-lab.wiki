@@ -1,7 +1,7 @@
 
 ### Priority (Oct 26th, 2022)
 
-1. User App Design
+1. User App Design & Implementation
 
 2. Infra as a Code
 
