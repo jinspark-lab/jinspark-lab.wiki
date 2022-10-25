@@ -1,4 +1,19 @@
 
+### Priority (Oct 26th, 2022)
+
+1. User App Design
+
+2. Infra as a Code
+
+3. Sharable Content Design
+
+4. URL Shortener
+
+5. Sharable Content Implementation
+
+6. Opensearch Logging
+
+
 ### Priority (July 21st, 2022)
 
 1. Refactoring (FE)
