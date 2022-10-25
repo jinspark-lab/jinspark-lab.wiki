@@ -1,4 +1,13 @@
 
+# What is Admin Page?
+
+Admin Page is maintenance tool for User's data.
+
+As for "User", it means a user for this service which has "ADMIN" or "HOST" level in its account level.
+
+GUEST user cannot access to admin page, and they can only see the "jinspark lab".
+
+
 # Admin DB Access Strategy
 
 ### Option 1) Delete All + Insert All
