@@ -10,7 +10,7 @@ Each apps can be implemented with different service stacks. (MSA)
 
 ## UI/UX
 
-### Query Pattern
+### Access Pattern
 
 1. Make Users to access the user app list when page is shown
 
@@ -31,5 +31,5 @@ Pros
 Cons
 - Inconsistent User experience for the entire web page (requires additional step to access the content)
 
-* Result
+### Result
  : For now, choose 1st approach which loads every content at once
