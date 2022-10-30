@@ -33,3 +33,15 @@ Cons
 
 ### Result
  : For now, choose 1st approach which loads every content at once
+
+## Database Design
+
+1. Make DB table to store metadata (UserAppShortcut)
+ : Store UserId, AppId, Thumbnail
+ : By default, server hits metadata table.
+
+2. Make DB table to store details (UserApp)
+ : Store UserId, AppId, etc (Refer to draw.io design doc)
+ : When user clicks each user app, server sends a query to userapp table using userId & appId (Not scan query).
+
+
