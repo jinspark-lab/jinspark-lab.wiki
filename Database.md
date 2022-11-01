@@ -10,8 +10,8 @@
 ## Connection Pool Library
 
 ### c3p0
- : Adopted due to resilience and stableness comparing to classic JDBC connection pooling
- : Tested long time
+ : Adopted due to resilience and stableness comparing to classic JDBC connection pooling.      
+ : Tested long time.      
 
 - Issues
 1. Connection Pooling delay when it connects to database for the first time
@@ -19,9 +19,10 @@
 3. Connection Timeout issue for given connection
 
 ### HikaryCP
- : Converted from c3p0 -> HikaryCP at (https://github.com/jinspark-lab/jinspark-lab/pull/73/commits/c95294d2e964823d408b810060f78c64390982a3)
- : Tested and got better benchmark performance
- : No connection pooling delay when application comes up for the first time
+ : Converted from c3p0 -> HikaryCP at (https://github.com/jinspark-lab/jinspark-lab/pull/73/commits/c95294d2e964823d408b810060f78c64390982a3).        
+ : Tested and got better benchmark performance.        
+ : No connection pooling delay when application comes up for the first time.        
+> For now we are using HikaryCP rather than c3p0
 
 ### Sharing Strategy
 
