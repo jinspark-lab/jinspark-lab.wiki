@@ -22,7 +22,7 @@
  : Cost Optimized options for log shipping & buffering.      
 
 - Cons
- : To integrate it with App Server, We cannot implement Natively via CDK (need to put Delivery Stream manually) 
+ : To integrate it with App Server, We cannot implement Natively via CDK (need to put Delivery Stream manually)       
  : If we want to use it, we should use Kinesis Agent / Kinesis SDK.      
 
 > Use it to analyze general logs. Implement it with SDK, rather than using Kinesis Agent (Want to control via Code)        
