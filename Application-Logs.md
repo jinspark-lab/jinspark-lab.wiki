@@ -23,7 +23,6 @@
 
 - Cons
  : To integrate it with App Server, We cannot implement Natively via CDK (need to put Delivery Stream manually) 
- : In CDK, Kinesis Data Firehose does not support OpenSearch Destination natively (Only S3 Bucket native support)     
  : If we want to use it, we should use Kinesis Agent / Kinesis SDK.      
 
 > Use it to analyze general logs. Implement it with SDK, rather than using Kinesis Agent (Want to control via Code)        
