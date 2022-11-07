@@ -69,8 +69,19 @@
 
 > Need to research more
 
-## Log Storage
+4. Kafka / MSK
 
-## Log Analysis
+- Pros.     
+ : Performant and versatile
+
+- Cons.     
+ : Expensive considering Producers & Consumers infrastructure, and provisioned cost of kafka
+
+> MSK Serverless can be a good option. Set aside the option and check it after
+(https://github.com/aws/aws-cdk/issues/20362)
+
+## Log Destination
+
+
 
 
