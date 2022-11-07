@@ -5,23 +5,23 @@
 
 1. Direct PUT
 
-- Pros 
+- Pros       
 (1) Easy to implement
 
-- Cons
+- Cons        
 (1) Not the best option for backend resiliency
 
 2. PUT via queue / buffer
 
-- Pros
-(1) Reasonable performance & excellent resiliency
+- Pros       
+(1) Reasonable performance & excellent resiliency            
 (2) Able to implement via CDK
 
-- Cons
-(1) Options are limited
-(2) Considering to use Kafka, some issues to tackle on CDK side
+- Cons         
+(1) Options are limited          
+(2) Considering to use Kafka, some issues to tackle on CDK side 
 
-3. API way
+3. API way        
 
 - Pros
 (1) Easy to access from each services
