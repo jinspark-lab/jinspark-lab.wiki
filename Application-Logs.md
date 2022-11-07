@@ -17,19 +17,18 @@
 (1) Reasonable performance & excellent resiliency            
 (2) Able to implement via CDK
 
-- Cons         
-(1) Options are limited          
-(2) Considering to use Kafka, some issues to tackle on CDK side 
+- Cons             
+(1) Considering to use Kafka, some issues to tackle on CDK side 
 
 3. API way        
 
-- Pros
-(1) Easy to access from each services
-(2) Easy to design as Infrastructure as a code
+- Pros           
+(1) Easy to access from each services         
+(2) Easy to design as Infrastructure as a code       
 
-- Cons
-(1) More hops to consider
-(2) May incur additional latencies depends on its design
+- Cons          
+(1) More hops to consider          
+(2) May incur additional latencies depends on its design      
 
 ### In terms of shipping options
 
