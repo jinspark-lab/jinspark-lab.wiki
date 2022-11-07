@@ -29,6 +29,31 @@ Cause: com.mysql.cj.jdbc.exceptions.CommunicationsException: The last packet suc
  : No connection pooling delay when application comes up for the first time.        
 > For now we are using HikaryCP rather than c3p0
 
+## Transaction Executor Type
+
+1. SIMPLE
+ : Do not use Preprocessed statement and query new statement everytime.
+
+Pros:      
+- Can get each transaction ID from query
+
+Cons:        
+- Need more codes when design bulk insert / update
+
+2. BATCH
+
+Pros:        
+- Can easily implement bulk insert / update
+
+Cons:        
+- Cannot get each transaction ID from query
+
+> For now, keep BATCH executor. Because it is not necessary to gain transaction ID from queries.
+
+Refer to : https://topic.alibabacloud.com/a/two-ways-to-bulk-insert-in-mybatis-insert-efficiently-_java_8_8_20134817.html 
+
+## DB Access Pattern
+
 ### Sharing Strategy
 
 Basically the project defines user_id as sharing key.
