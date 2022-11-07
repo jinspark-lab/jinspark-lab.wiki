@@ -82,6 +82,8 @@
 
 ## Log Destination
 
+### Elasticsearch
+ : ElasticSearch would be the best option
 
 
 
