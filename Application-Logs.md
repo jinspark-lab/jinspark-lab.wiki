@@ -3,7 +3,7 @@
 
 ### In terms of interface
 
-*1. Direct PUT
+* 1. Direct PUT
 
 - Pros 
 (1) Easy to implement
