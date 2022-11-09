@@ -9,4 +9,4 @@
 
 ![OpenSearch](https://d26rx9t37cawwe.cloudfront.net/opensearch_dashboard.png)
 
- : Use dev-win Window bastion Instance
+ : Use dev-win Window bastion Instance (via Company VPN)
