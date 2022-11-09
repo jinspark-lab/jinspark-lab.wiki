@@ -1,7 +1,7 @@
 
 # ElasticSearch + Kibana
 
-![OpenSearch] https://d26rx9t37cawwe.cloudfront.net/opensearch_proxy.png
+![OpenSearch](https://d26rx9t37cawwe.cloudfront.net/opensearch_proxy.png)
 
  : Use AWS OpenSearch for Main Analytics Platform
 
