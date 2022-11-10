@@ -1,9 +1,9 @@
 
-## Log Shipping
+# Log Shipping
 
-### In terms of interface
+## In terms of interface
 
-1. Direct PUT
+### Direct PUT
 
 - Pros       
 (1) Easy to implement
@@ -11,7 +11,7 @@
 - Cons        
 (1) Not the best option for backend resiliency
 
-2. PUT via queue / buffer
+### PUT via queue / buffer
 
 - Pros       
 (1) Reasonable performance & excellent resiliency            
@@ -20,7 +20,7 @@
 - Cons             
 (1) Considering to use Kafka, some issues to tackle on CDK side 
 
-3. API way        
+### API way        
 
 - Pros           
 (1) Easy to access from each services         
@@ -30,9 +30,9 @@
 (1) More hops to consider          
 (2) May incur additional latencies depends on its design      
 
-### In terms of shipping options
+## In terms of shipping options
 
-1. CloudWatch Logs (AwsLogDriver)
+### CloudWatch Logs (AwsLogDriver)
 
 - Pros.        
  : Easy to implement and put logs directly.      
@@ -44,7 +44,7 @@
 
 > Use it to analyze hot-path logs.    
 
-2. Kinesis Data FireHose
+### Kinesis Data FireHose
 
 - Pros.       
  : Can store logs in various destinations.      
@@ -56,7 +56,9 @@
 
 > Use it to analyze general logs. Implement it with SDK, rather than using Kinesis Agent (Want to control via Code)        
 
-3. FluentD / FluentBit (FireLens)
+
+
+### FluentD / FluentBit (FireLens)
 
 - Pros        
  : Can seperate Log shipping codes from Application Codes easily        
@@ -69,7 +71,7 @@
 
 > Need to research more
 
-4. Kafka / MSK
+### Kafka / MSK
 
 - Pros.     
  : Performant and versatile
@@ -80,9 +82,9 @@
 > MSK Serverless can be a good option. Set aside the option and check it after
 (https://github.com/aws/aws-cdk/issues/20362)
 
-## Log Destination
+# Log Destination
 
-### Elasticsearch
+## Elasticsearch
  : ElasticSearch would be the best option
 
 
