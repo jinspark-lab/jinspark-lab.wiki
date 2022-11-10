@@ -56,11 +56,6 @@
 
 > Use it to analyze general logs. Implement it with SDK, rather than using Kinesis Agent (Want to control via Code)        
 
-*! Issues using Kinesis Data Firehose.       
- : Using Kinesis Firehose SDK, Data record should be base64 encoded string. It is directly forwarded to Elasticsearch and makes an error (expected JSON, but received String).        
- : Can solve converting issue using Lambda function, but L1 CDK construct does not support Lambda Integration.       
-
-
 ### FluentD / FluentBit (FireLens)
 
 - Pros        
