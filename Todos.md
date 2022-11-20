@@ -11,7 +11,7 @@
 
 5. Sharable Content Implementation
 
-6. Opensearch Logging
+6. Opensearch Logging (O)
 
 
 ### Priority (July 21st, 2022)
