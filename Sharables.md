@@ -19,7 +19,17 @@ This is the sharable Resume document that is published by Authorized User. It de
 
 This is the set of UserApp which Authorized users published on their main lab. This must include its URL to share it as content.
 
-## Workflow (Developing)
+## How it works
+
+### Architecture
+
+![Arch](https://d26rx9t37cawwe.cloudfront.net/sharable_content_arch.png)
+
+* Frontend is based on Lab S3 Bucket.
+* Content creation is allowed through MainLab API.
+* Frontend call API responses from separate Service API.
+
+### Workflow (Developing)
 
 - When Authorized Users create content link in the main lab, content Id and content URL will be stored into another database.
 
