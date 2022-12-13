@@ -25,11 +25,11 @@ This is the set of UserApp which Authorized users published on their main lab. T
 
 ![Arch](https://d26rx9t37cawwe.cloudfront.net/sharable_content_arch.png)
 
-* Frontend is based on Lab S3 Bucket.
+* Frontend is always based on Lab S3 Bucket. It is serverless and optimized way to serve static web pages without changing domain name.
 * Content creation is allowed through MainLab API.
 * Frontend call API responses from separate Service API.
 
-### Workflow (Developing)
+### Workflow
 
 - When Authorized Users create content link in the main lab, content Id and content URL will be stored into another database.
 
